@@ -1,0 +1,2 @@
+# codex-claude-collaboration
+WindowsでCodexとClaudeを連携し、Markdownでのレビュー依頼から回答の照合・実装までを進めるCodexスキル。
