@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude連携"
+  short_description: "Claudeのチャット準備から回答の照合と実装までを効率化"
+  default_prompt: "$claude-collaboration を使い、Claudeと照合しながらこの修正を検証してください。"
